@@ -4,17 +4,17 @@
     "url": "https://www.morfans.cn",
     "icon": "https://icons.duckduckgo.com/ip3/www.morfans.cn.ico",
     "slug": "blog-gz99",
-    "status": "up",
+    "status": "down",
     "uptime": "93.28%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "96.86%",
     "uptimeMonth": "78.47%",
     "uptimeYear": "93.28%",
-    "time": 3518,
-    "timeDay": 1736,
-    "timeWeek": 1596,
-    "timeMonth": 1754,
-    "timeYear": 3518,
+    "time": 3512,
+    "timeDay": 1755,
+    "timeWeek": 1616,
+    "timeMonth": 1755,
+    "timeYear": 3512,
     "dailyMinutesDown": {
       "2026-08-01": 52,
       "2026-08-16": 21,
@@ -43,7 +43,8 @@
       "2026-12-05": 418,
       "2026-12-04": 74,
       "2026-12-06": 116,
-      "2026-12-14": 317
+      "2026-12-14": 317,
+      "2026-12-17": 0
     }
   },
   {
