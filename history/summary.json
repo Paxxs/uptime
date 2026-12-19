@@ -6,14 +6,14 @@
     "slug": "blog-gz99",
     "status": "up",
     "uptime": "93.23%",
-    "uptimeDay": "99.75%",
-    "uptimeWeek": "93.04%",
-    "uptimeMonth": "77.59%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "93.08%",
+    "uptimeMonth": "77.60%",
     "uptimeYear": "93.23%",
     "time": 3483,
     "timeDay": 1581,
     "timeWeek": 1522,
-    "timeMonth": 1653,
+    "timeMonth": 1601,
     "timeYear": 3483,
     "dailyMinutesDown": {
       "2026-08-01": 52,
@@ -44,8 +44,7 @@
       "2026-12-04": 74,
       "2026-12-06": 116,
       "2026-12-14": 317,
-      "2026-12-17": 381,
-      "2026-12-19": 4
+      "2026-12-17": 381
     }
   },
   {
@@ -80,7 +79,7 @@
     "time": 1018,
     "timeDay": 1219,
     "timeWeek": 1109,
-    "timeMonth": 1072,
+    "timeMonth": 1073,
     "timeYear": 1018,
     "dailyMinutesDown": {
       "2026-10-29": 705,
@@ -122,7 +121,7 @@
     "time": 391,
     "timeDay": 626,
     "timeWeek": 419,
-    "timeMonth": 424,
+    "timeMonth": 417,
     "timeYear": 391,
     "dailyMinutesDown": {}
   },
@@ -140,7 +139,7 @@
     "time": 653,
     "timeDay": 796,
     "timeWeek": 689,
-    "timeMonth": 703,
+    "timeMonth": 694,
     "timeYear": 653,
     "dailyMinutesDown": {}
   }
